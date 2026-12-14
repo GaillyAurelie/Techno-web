@@ -32,11 +32,11 @@ export default function PersonnalCV() {
 
         <main className="cv-main">
           <section className="cv-section">
-            <h2>🎓 Formation</h2>
+            <h2> Formation</h2>
 
             <div className="cv-item">
-              <h3>2024 - Aujourd'hui</h3>
-              <p>Formation d'ingénieur industriel à ECAM</p>
+              <h3>2024 - Aujourd&apos;hui</h3>
+              <p>Formation d&apos;ingénieur industriel à ECAM</p>
               <small>3ème année de bachelier</small>
             </div>
 
@@ -57,7 +57,7 @@ export default function PersonnalCV() {
           </section>
 
           <section className="cv-section">
-            <h2>💼 Expériences</h2>
+            <h2> Expériences</h2>
 
             <div className="cv-item">
               <h3>Job étudiant</h3>

@@ -18,7 +18,7 @@ export default async function EditPostPage(props: EditPostPageProps) {
 
   return (
     <section className="space-y-4">
-      <h1 className="text-2xl text-purple-600">Modifier l'article</h1>
+      <h1 className="text-2xl text-purple-600">Modifier l&apos;article</h1>
 
       <form action={editPost} className="flex flex-col gap-3 max-w-lg">
         <input type="hidden" name="id" value={post.id} />

@@ -5,8 +5,6 @@ import { eq } from "drizzle-orm";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 
-const tasks_list: { title: string; done: boolean}[] = []
-
 export async function getTasks() {
     return await db.select().from(tasksTable)
 }

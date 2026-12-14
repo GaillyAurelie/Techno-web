@@ -17,6 +17,11 @@ export function Navbar() {
             My To Do List
           </a>
         </li>
+        <li>
+          <a href="/my-blog" className="hover:text-gray-400">
+            My blog
+          </a>
+        </li>
       </ul>
     </nav>
   );

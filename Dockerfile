@@ -23,7 +23,7 @@ COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
 
 COPY --from=deps --chown=nextjs:nodejs /app/node_modules/drizzle-orm ./node_modules/drizzle-orm
 COPY --from=builder --chown=nextjs:nodejs /app/drizzle ./drizzle
-COPY --from=builder --chown=nextjs:nodejs /app/scripts/migrate.mjs /app/docker-entrypoint.sh ./
+COPY --from=builder --chown=nextjs:nodejs /scripts/migrate.mjs /app/docker-entrypoint.sh ./
 RUN chmod +x ./docker-entrypoint.sh
 
 USER nextjs

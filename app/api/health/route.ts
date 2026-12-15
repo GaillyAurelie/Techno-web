@@ -1,15 +1,27 @@
-import { NextResponse } from "next/server";
-import { sql } from "drizzle-orm";
+import { connection } from "next/server";
 import { db } from "@/db";
+import { sql } from "drizzle-orm";
 
 export async function GET() {
+  // Empêche l'exécution pendant la génération statique.
+  await connection();
+
   try {
     await db.execute(sql`SELECT 1`);
-    return NextResponse.json({
+
+    return Response.json({
       status: "ok",
-      version: process.env.APP_VERSION ?? "dev",
+      database: "connected",
     });
-  } catch {
-    return NextResponse.json({ status: "error" }, { status: 503 });
+  } catch (error) {
+    console.error("[health] Database check failed:", error);
+
+    return Response.json(
+      {
+        status: "error",
+        database: "disconnected",
+      },
+      { status: 503 },
+    );
   }
 }
